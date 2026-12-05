@@ -1505,6 +1505,14 @@ img {
   color: var(--white);
 }
 
+.education-card h3 {
+  transition: color 180ms ease;
+}
+
+.education-card h3:hover {
+  color: var(--cyan);
+}
+
 .certification-heading {
   display: block;
   text-align: center;
