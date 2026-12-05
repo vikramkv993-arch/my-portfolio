@@ -1459,11 +1459,6 @@ img {
   display: none;
 }
 
-.education-card:first-child,
-.education-card:first-child:hover {
-  background: #262626;
-}
-
 .education-icon {
   width: auto;
   height: auto;
