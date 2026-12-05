@@ -138,5 +138,3 @@ contactForm.addEventListener("submit", (event) => {
 
   window.location.href = mailto;
 });
-
-document.querySelector("#current-year").textContent = String(new Date().getFullYear());
