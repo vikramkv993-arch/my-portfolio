@@ -8,8 +8,6 @@ const certificateDialogTitle = document.querySelector(".dialog-title");
 const certificateDialogImage = document.querySelector(".dialog-image");
 const contactForm = document.querySelector("#contact-form");
 const aboutTabs = [...document.querySelectorAll(".about-tab")];
-const certificateCards = [...document.querySelectorAll(".certificate-card")];
-const seeMoreCertificates = document.querySelector("#see-more-certificates");
 
 function setMenuOpen(isOpen) {
   menuToggle.setAttribute("aria-expanded", String(isOpen));
@@ -99,23 +97,12 @@ aboutTabs.forEach((tab, index) => {
   });
 });
 
-seeMoreCertificates.addEventListener("click", () => {
-  const isExpanded = seeMoreCertificates.getAttribute("aria-expanded") === "true";
-  certificateCards.slice(3).forEach((card) => {
-    card.hidden = isExpanded;
-    if (!isExpanded) card.classList.add("is-visible");
-  });
-  seeMoreCertificates.setAttribute("aria-expanded", String(!isExpanded));
-  seeMoreCertificates.textContent = isExpanded ? "See more" : "See less";
-});
-
 document.querySelectorAll("[data-certificate]").forEach((button) => {
   button.addEventListener("click", () => {
     const imagePath = decodeURIComponent(button.dataset.certificate);
-    const thumbnail = button.querySelector("img");
     certificateDialogTitle.textContent = button.dataset.title;
     certificateDialogImage.src = imagePath;
-    certificateDialogImage.alt = thumbnail.alt;
+    certificateDialogImage.alt = button.dataset.title;
 
     if (typeof certificateDialog.showModal === "function") {
       certificateDialog.showModal();
