@@ -1461,7 +1461,7 @@ img {
 
 .education-card:first-child,
 .education-card:first-child:hover {
-  background: var(--cyan);
+  background: #000000;
 }
 
 .education-icon {
