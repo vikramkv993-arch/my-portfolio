@@ -1509,7 +1509,7 @@ img {
   transition: color 180ms ease;
 }
 
-.education-card h3:hover {
+.education-card:hover h3 {
   color: var(--cyan);
 }
 
